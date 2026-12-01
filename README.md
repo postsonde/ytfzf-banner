@@ -41,4 +41,6 @@ yt
 - [`ytfzf`](https://github.com) + `fzf` + `mpv` / `yt-dlp`
 
 ---
-*Built on Linux by [@postsonde](https://github.com/postsonde) — Trust the code, not the pixels.* 🧛‍♂️
+*Built on Linux by [@postsonde](https://postsonde.github.io) — Trust the code, not the pixels.* 🧛‍♂️
+
+**GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://github.com/postsonde)
