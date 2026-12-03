@@ -36,6 +36,7 @@ source ~/.bashrc
 ```
 
 Run it with:
+
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B)
 ```bash
