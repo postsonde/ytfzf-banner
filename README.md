@@ -19,7 +19,6 @@
 ### One-Liner (via `curl`)
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B)
-
 ```bash
 curl -fsSL https://github.com/postsonde/ytfzf-banner//main/install_ytfzf_banner.sh | bash && source ~/.bashrc
 ```
@@ -28,7 +27,6 @@ curl -fsSL https://github.com/postsonde/ytfzf-banner//main/install_ytfzf_banner.
 
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
 ![Shell](https://img.shields.io/badge/Shell-50FA7B)
-
 ```bash
 git clone https://github.com/postsonde/ytfzf-banner/main/install_ytfzf_banner.sh
 cd ytfzf-banner
@@ -38,6 +36,8 @@ source ~/.bashrc
 ```
 
 Run it with:
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
 ```bash
 yt
 ```
