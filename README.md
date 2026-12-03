@@ -1,6 +1,6 @@
 # ⚡ YTFZF PASTEL BANNER
-
-### 🌸 HORIZONTALLY CENTERED PINK-RED PASTEL ASCII LAUNCHER FOR `ytfzf`.
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> ### 🌸 HORIZONTALLY CENTERED PINK-RED PASTEL ASCII LAUNCHER FOR `ytfzf`.
 
 ![ytfzf Pastel Banner Preview](screenshot_ytfzf.png)
 
@@ -16,14 +16,17 @@
 
 ## 🚀 Quick Install
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ### One-Liner (via `curl`)
 ```bash
-curl -fsSL https://github.com/postsonde/ytfzf-banner/install_ytfzf_banner.sh | bash && source ~/.bashrc
+curl -fsSL https://github.com/postsonde/ytfzf-banner//main/install_ytfzf_banner.sh | bash && source ~/.bashrc
 ```
 
 ### Manual Install
 ```bash
-git clone https://github.com/postsonde/ytfzf-banner/install_ytfzf_banner.sh
+git clone https://github.com/postsonde/ytfzf-banner/main/install_ytfzf_banner.sh
 cd ytfzf-banner
 chmod +x install_ytfzf_banner.sh
 ./install_ytfzf_banner.sh
@@ -44,4 +47,5 @@ yt
 *Built on Linux by [@postsonde](https://postsonde.github.io) — Trust the code, not the pixels.* 🧛‍♂️
 
 ---
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
