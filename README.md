@@ -1,6 +1,6 @@
 # ⚡ YTFZF PASTEL BANNER
 > **⚡ RAW INTERFACE // postsonde·**<br>
-> ### 🌸 HORIZONTALLY CENTERED PINK-RED PASTEL ASCII LAUNCHER FOR `ytfzf`.
+> 🌸 HORIZONTALLY CENTERED PINK-RED PASTEL ASCII LAUNCHER FOR `ytfzf`.
 
 ![ytfzf Pastel Banner Preview](screenshot_ytfzf.png)
 
